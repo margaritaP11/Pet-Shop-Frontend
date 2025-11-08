@@ -1,0 +1,110 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal {
+  background-color: #0d50ff;
+  color: white;
+  padding: 2rem;
+  border-radius: 0.75rem;
+  max-width: 26.25rem;
+  width: 90%;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.3s ease;
+}
+
+.close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+.titleCong {
+  font-family: Montserrat;
+  font-weight: 600;
+  font-style: SemiBold;
+  font-size: 40px;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+.textModal {
+  font-family: Montserrat;
+  font-weight: 300;
+  font-style: SemiBold;
+  font-size: 20px;
+  line-height: 1.3;
+}
+.close:hover {
+  color: #ff4d4f;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+@media (max-width: 1024px) {
+  .modal {
+    padding: 1.5rem;
+    max-width: 90%;
+    border-radius: 0.75rem;
+  }
+
+  .titleCong {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .textModal {
+    font-size: 1.25rem;
+  }
+
+  .close {
+    font-size: 1.25rem;
+    top: 0.75rem;
+    right: 0.75rem;
+  }
+}
+@media (max-width: 600px) {
+  .modal {
+    padding: 1rem;
+    max-width: 100%;
+    border-radius: 0.5rem;
+  }
+
+  .titleCong {
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+  }
+
+  .textModal {
+    font-size: 1rem;
+  }
+
+  .close {
+    font-size: 1rem;
+    top: 0.5rem;
+    right: 0.5rem;
+  }
+}

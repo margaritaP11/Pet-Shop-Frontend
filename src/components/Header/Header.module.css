@@ -1,0 +1,163 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+  background-color: #ffffff;
+  height: 128px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid #dddddd;
+  width: 100%;
+  padding: 0 55px 0 55px;
+  margin: 0 auto;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+}
+
+.logoLink {
+  display: inline-block;
+}
+
+.nav {
+  display: flex;
+  gap: 2rem;
+}
+
+.link {
+  text-decoration: none;
+  color: #333;
+
+  font-family: Montserrat;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 20px;
+  position: relative;
+  transition: all 0.3s ease;
+  letter-spacing: 0%;
+}
+.link:hover {
+  color: #0077cc;
+  transform: translateY(4px);
+}
+
+.link.active {
+  color: #0077cc;
+  border-bottom: 2px solid #0077cc;
+  transform: scale(0.95);
+}
+.link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #0077cc;
+  transition: width 0.3s ease;
+}
+
+.link:hover::after {
+  width: 100%;
+}
+.cart {
+  font-size: 1.5rem;
+  text-decoration: none;
+  position: relative;
+}
+.badge {
+  position: absolute;
+  top: -18px;
+
+  background-color: #007bff;
+  color: white;
+  border-radius: 50%;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: bold;
+  line-height: 1;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.active {
+  color: #0077cc;
+  border-bottom: 2px solid #0077cc;
+}
+.cart img {
+  transition: transform 0.3s ease;
+}
+
+.cart:hover img {
+  transform: translateY(4px);
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.cart:active img {
+  transform: scale(0.95);
+}
+.logo {
+  width: 70px;
+  height: 70px;
+
+  transition: transform 0.3s ease;
+}
+
+.logoLink:hover .logo {
+  transform: translateY(4px);
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.logoLink:active .logo {
+  transform: scale(0.95);
+}
+@media (max-width: 1024px) {
+  .header {
+    height: auto;
+    padding: 1rem;
+    gap: 1rem;
+  }
+  .logo {
+    margin-left: 0;
+    width: 60px;
+    height: 60px;
+  }
+  .nav {
+    align-items: center;
+    gap: 1rem;
+  }
+  .link {
+    font-size: 18px;
+  }
+  .cart {
+    margin-right: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 0.5rem;
+    flex-direction: column;
+  }
+  .logo {
+    width: 50px;
+    height: 50px;
+  }
+  .link {
+    font-size: 16px;
+  }
+  .nav {
+    gap: 0.5rem;
+    flex-direction: column;
+  }
+  .cart {
+    font-size: 1.2rem;
+  }
+}
